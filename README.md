@@ -6,6 +6,9 @@
 
 A sophisticated machine learning application that provides accurate house price estimates using advanced regression models with polynomial features and interaction terms.
 
+## Live Preview
+https://house-price-predictor-by-saiteja.streamlit.app/
+
 ## ✨ Features
 
 - **🎯 Accurate Predictions**: Ridge Regression model with polynomial features for precise price estimates
@@ -146,3 +149,4 @@ If you have any questions or issues, please open an issue on GitHub or contact t
 ---
 
 **Made with ❤️ using Streamlit and Scikit-learn**
+
