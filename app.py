@@ -553,3 +553,12 @@ Trained on the Housing dataset with features engineered for better accuracy.
 </div>
 """, unsafe_allow_html=True)
 st.markdown('</div>', unsafe_allow_html=True)
+
+# NOTE
+st.markdown('<div class="section-title">📝 NOTE</div>', unsafe_allow_html=True)
+st.markdown("""
+<div style="color: #64748b; font-size: 1rem; line-height: 1.6; text-align: center;">
+The website should be displayed in light mode, be careful that the website doesn't look good in dark mode.
+</div>
+""", unsafe_allow_html=True)
+st.markdown('</div>', unsafe_allow_html=True)
